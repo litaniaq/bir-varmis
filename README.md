@@ -66,4 +66,4 @@ Altı masal Vikikaynak'taki anonim metinlerden, iki masal Ziya Gökalp'in *Altı
 ## Bağlantılar
 
 - GitHub deposu: [https://raw.githubusercontent.com/litaniaq/bir-varmis/main/index.html]
-- Video sunumu: [VİDEO BAĞLANTISI EKLENECEK]
+- Video sunumu: [https://youtu.be/6B6669ecf70?si=p3GRhD6hqLt8GSkM]
